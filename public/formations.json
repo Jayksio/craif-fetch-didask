@@ -48,6 +48,14 @@
     "is_new": true
   },
   {
+    "slug": "suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
+    "name": "Découvrir les missions du CRAIF",
+    "duration": 80,
+    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/94ea1e7f706e4ca9abe05fe91c742c0b.png",
+    "url": "https://craif.didask.com/fr/courses/suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
+    "is_new": true
+  },
+  {
     "slug": "demarche-diagnostique-du-tsa-chez-lenfant-et-ladolescent",
     "name": "Démarche diagnostique du TSA chez l'enfant et l'adolescent",
     "duration": 51,
@@ -69,14 +77,6 @@
     "duration": 28,
     "image": "https://didask-v3-uploads.s3.amazonaws.com/production/unsplash/-Ux5mdMJNEA",
     "url": "https://craif.didask.com/fr/courses/signes-de-reperage-du-tsa",
-    "is_new": true
-  },
-  {
-    "slug": "suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
-    "name": "Suivez Max - Un parcours interactif pour découvrir les missions du CRAIF",
-    "duration": 80,
-    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/94ea1e7f706e4ca9abe05fe91c742c0b.png",
-    "url": "https://craif.didask.com/fr/courses/suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
     "is_new": true
   },
   {
