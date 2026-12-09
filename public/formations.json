@@ -72,6 +72,14 @@
     "is_new": true
   },
   {
+    "slug": "comprendre-les-troubles-du-neurodeveloppement-tnd",
+    "name": "Les Troubles du NeuroDéveloppement (TND)",
+    "duration": 36,
+    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/e8e6b74e0be04056898eb4e4bef0b27f.png",
+    "url": "https://craif.didask.com/fr/courses/comprendre-les-troubles-du-neurodeveloppement-tnd",
+    "is_new": true
+  },
+  {
     "slug": "signes-de-reperage-du-tsa",
     "name": "Signes de repérage du TSA",
     "duration": 28,
@@ -133,14 +141,6 @@
     "duration": 60,
     "image": "https://didask-v3-uploads.s3.amazonaws.com/5470200701364418a57af09e40707e55.jpg",
     "url": "https://craif.didask.com/fr/courses/lorientation",
-    "is_new": false
-  },
-  {
-    "slug": "comprendre-les-troubles-du-neurodeveloppement-tnd",
-    "name": "Les Troubles du NeuroDéveloppement (TND)",
-    "duration": 36,
-    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/e8e6b74e0be04056898eb4e4bef0b27f.png",
-    "url": "https://craif.didask.com/fr/courses/comprendre-les-troubles-du-neurodeveloppement-tnd",
     "is_new": false
   },
   {
