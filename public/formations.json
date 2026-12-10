@@ -48,6 +48,14 @@
     "is_new": true
   },
   {
+    "slug": "comprendre-les-troubles-du-neurodeveloppement-tnd",
+    "name": "Comprendre les Troubles du NeuroDéveloppement (TND)",
+    "duration": 45,
+    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/e8e6b74e0be04056898eb4e4bef0b27f.png",
+    "url": "https://craif.didask.com/fr/courses/comprendre-les-troubles-du-neurodeveloppement-tnd",
+    "is_new": true
+  },
+  {
     "slug": "suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
     "name": "Découvrir les missions du CRAIF",
     "duration": 80,
@@ -69,14 +77,6 @@
     "duration": 130,
     "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/4b6de9da81644155b23184023fb9ea9e.png",
     "url": "https://craif.didask.com/fr/courses/developper-la-communication-chez-les-personnes-autistes",
-    "is_new": true
-  },
-  {
-    "slug": "comprendre-les-troubles-du-neurodeveloppement-tnd",
-    "name": "Les Troubles du NeuroDéveloppement (TND)",
-    "duration": 36,
-    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/e8e6b74e0be04056898eb4e4bef0b27f.png",
-    "url": "https://craif.didask.com/fr/courses/comprendre-les-troubles-du-neurodeveloppement-tnd",
     "is_new": true
   },
   {
