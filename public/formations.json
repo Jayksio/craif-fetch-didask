@@ -56,6 +56,14 @@
     "is_new": true
   },
   {
+    "slug": "derriere-le-comportement-comprendre-pour-mieux-accompagner",
+    "name": "Derrière le comportement : comprendre pour mieux accompagner",
+    "duration": 80,
+    "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/16b41e62281d4dc78cd84ba5fdff97fa.png",
+    "url": "https://craif.didask.com/fr/courses/derriere-le-comportement-comprendre-pour-mieux-accompagner",
+    "is_new": true
+  },
+  {
     "slug": "suivez-max-un-parcours-interactif-pour-decouvrir-les-missions-du-craif",
     "name": "Découvrir les missions du CRAIF",
     "duration": 80,
@@ -81,7 +89,7 @@
   },
   {
     "slug": "les-particularites-sensorielles-dans-lautisme-comprendre-et-agir",
-    "name": "Les particularités sensorielles ",
+    "name": "Les particularités sensorielles dans l'autisme : comprendre et agir",
     "duration": 90,
     "image": "https://didask-v3-uploads.s3.eu-west-1.amazonaws.com/d32c4f5654bc48f1abc702f7bddc9227.png",
     "url": "https://craif.didask.com/fr/courses/les-particularites-sensorielles-dans-lautisme-comprendre-et-agir",
